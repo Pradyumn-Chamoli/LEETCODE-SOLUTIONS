@@ -152,6 +152,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3731-find-missing-elements) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3842-toggle-light-bulbs](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3842-toggle-light-bulbs) |
 | [3861-minimum-capacity-box](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3861-minimum-capacity-box) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3875-construct-uniform-parity-array-i) |
@@ -193,6 +194,7 @@
 | [3718-smallest-missing-multiple-of-k](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3731-find-missing-elements](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3842-toggle-light-bulbs) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -217,6 +219,7 @@
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3842-toggle-light-bulbs) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -554,6 +557,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3842-toggle-light-bulbs) |
 | [3886-sum-of-sortable-integers](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Math
