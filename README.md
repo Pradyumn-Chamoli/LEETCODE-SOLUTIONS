@@ -44,6 +44,7 @@
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3856-trim-trailing-vowels](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3894-traffic-signal-color) |
 | [3931-check-adjacent-digit-differences](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3931-check-adjacent-digit-differences) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Stack
@@ -220,6 +221,7 @@
 | [3360-stone-removal-game](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -597,6 +599,7 @@
 | [3875-construct-uniform-parity-array-i](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
