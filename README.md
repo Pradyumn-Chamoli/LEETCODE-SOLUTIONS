@@ -81,6 +81,7 @@
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0042-trapping-rain-water) |
 | [0046-permutations](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0047-permutations-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0085-maximal-rectangle) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -544,6 +545,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0047-permutations-ii) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0215-kth-largest-element-in-an-array) |
 | [0621-task-scheduler](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0621-task-scheduler) |
 | [0721-accounts-merge](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0721-accounts-merge) |
@@ -725,6 +727,7 @@
 |  |
 | ------- |
 | [0046-permutations](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0047-permutations-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0301-remove-invalid-parentheses) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Number Theory
