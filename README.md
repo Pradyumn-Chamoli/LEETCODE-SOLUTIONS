@@ -636,6 +636,7 @@
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0278-first-bad-version) |
 | [0778-swim-in-rising-water](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0778-swim-in-rising-water) |
 | [1201-ugly-number-iii](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -931,4 +932,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Pradyumn-Chamoli/LEETCODE-SOLUTIONS/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
